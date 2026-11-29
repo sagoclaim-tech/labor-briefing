@@ -33,7 +33,19 @@ button1_name: 노동뉴스 브리핑
 button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
 button2_name: 임신기 근로시간
 button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=000
+post_title: [청아노무법인] 노동뉴스 데일리 브리핑
+post_text: 2026.11.27(금)
+post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
 ```
+- post_ 세 줄은 채널 「소식」 게시용 값이다(아래 4번). 반드시 맨 아래에 두고 앞의 여섯 줄 순서는 바꾸지 않는다.
 - 같은 커밋에서 `handoff/kakao-log.txt` 맨 아래에 `YYYY-MM-DD | button2_name | button2_url` 한 줄을 덧붙인다(최근 30줄만 유지).
 - 브리핑 공개 주소가 열리는 것을 확인한 뒤에 올린다. 노무사님이 버튼 2를 대안으로 바꾸라고 하면 파일을 고쳐 다시 올린다.
 - 올린 뒤 공개 주소에서 date 줄이 오늘 날짜로 보이는지 확인한다(반영에 몇 분 걸릴 수 있음).
+
+## 4. 채널 「소식」 게시 (노무사님 2026. 11. 29. 지시로 추가)
+- 노무사님은 매일 메시지 발송 전에 채널에 「소식」 게시글을 먼저 올린다(2026. 11. 27. 기준 07:36 소식, 07:47 메시지). 네이버 블로그 글에 들어가는 카카오 링크가 이 소식 게시글 주소다. 따라서 순서는 소식 게시, 메시지 발송, 블로그 게시다.
+- 소식 글 형태: 제목 `[청아노무법인] 노동뉴스 데일리 브리핑`(고정), 내용은 날짜 한 줄 `YYYY.MM.DD(요일)` 예: `2026.11.27(금)`, 그리고 그날 브리핑 주소의 링크 카드.
+- 인계 파일 값: `post_title`(고정 문구), `post_text`(위 날짜 형식. 블로그 인계 파일의 kakao_post_date 와 글자 하나까지 같아야 한다), `post_url`(button1_url 과 같은 주소. 노무사님이 다른 꼬리표를 쓰라고 하시면 그에 따른다).
+- 소식 등록 버튼은 노무사님이 직접 누른다. ASIDE는 작성 화면까지만 준비한다.
+- 올라간 소식의 주소는 공개 목록 `https://pf.kakao.com/rocket-web/web/profiles/_xkxfgCX/posts` 에서 내용이 post_text 와 같은 글의 id 로 만든다: `https://pf.kakao.com/_xkxfgCX/contents/posts/{id}?post_only=true`
+- 보고에는 소식용 날짜 문구(post_text)도 한 줄 적는다.

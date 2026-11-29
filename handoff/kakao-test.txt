@@ -4,3 +4,6 @@ button1_name: 노동뉴스 브리핑
 button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
 button2_name: 판례·해석 모음
 button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent
+post_title: [청아노무법인] 노동뉴스 데일리 브리핑
+post_text: 2026.11.29(일) 시험
+post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
