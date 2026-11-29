@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>썸네일 2026. 11. 27. | 청아노무법인 노동뉴스 데일리 브리핑</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:#e9edf3;font-family:'Noto Sans KR',sans-serif;display:flex;flex-direction:column;align-items:center;padding:24px 12px;gap:16px;}
+  .stage{width:540px;height:540px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.15);}
+  .card{width:1080px;height:1080px;transform:scale(.5);transform-origin:0 0;position:relative;overflow:hidden;background:#1b4e9e;color:#fff;}
+  .ring{position:absolute;width:640px;height:640px;border-radius:50%;border:70px solid rgba(255,255,255,.09);top:-240px;right:-180px;}
+  .eng{position:absolute;left:80px;top:84px;font-size:27px;font-weight:700;letter-spacing:7px;color:#d4def0;}
+  .date{position:absolute;left:80px;top:157px;height:75px;padding:0 36px;border-radius:38px;background:#fff;color:#1b4e9e;font-size:40px;font-weight:900;display:flex;align-items:center;letter-spacing:-.5px;}
+  .title{position:absolute;left:76px;top:270px;font-size:128px;font-weight:900;line-height:1.08;letter-spacing:-3px;}
+  .list{position:absolute;left:80px;top:578px;list-style:none;}
+  .list li{display:flex;align-items:center;font-size:37px;font-weight:500;height:58px;margin-bottom:0;letter-spacing:-.5px;}
+  .list li::before{content:"";width:34px;height:34px;border-radius:50%;background:#ffd3cc;margin-right:14px;flex:none;}
+  .rule{position:absolute;left:80px;right:80px;top:898px;height:3px;background:#6f95d9;}
+  .firm{position:absolute;left:80px;top:930px;font-size:52px;font-weight:900;letter-spacing:-1px;}
+  .region{position:absolute;right:80px;top:950px;font-size:27px;color:#d4def0;}
+  button{border:0;border-radius:8px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer;background:#1b4e9e;color:#fff;font-family:inherit;}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="card" id="card">
+    <div class="ring"></div>
+    <div class="eng">LABOR NEWS DAILY BRIEFING</div>
+    <div class="date">2026. 11. 27 (금)</div>
+    <div class="title">노동뉴스<br>데일리 브리핑</div>
+    <ul class="list">
+      <li>노동위 우선심문사건 도입 추진</li>
+      <li>제3자 개입금지 조항 위헌 결정</li>
+      <li>지방정부 노동감독 12월 8일 시작</li>
+    </ul>
+    <div class="rule"></div>
+    <div class="firm">청아노무법인</div>
+    <div class="region">부산 · 울산 · 경남</div>
+  </div>
+</div>
+<button onclick="saveImg()">이미지 저장하기</button>
+<script>
+function saveImg(){
+  var el=document.getElementById('card');
+  var prev=el.style.transform;el.style.transform='none';
+  var st=el.parentNode;st.style.overflow='visible';
+  html2canvas(el,{scale:1,width:1080,height:1080,useCORS:true,backgroundColor:null}).then(function(c){
+    el.style.transform=prev;st.style.overflow='hidden';
+    var a=document.createElement('a');a.download='thumbnail_20261127.png';a.href=c.toDataURL('image/png');a.click();
+  });
+}
+</script>
+</body>
+</html>

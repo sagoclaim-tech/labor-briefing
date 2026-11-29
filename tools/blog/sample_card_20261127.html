@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TODAY'S PICKS 2026. 11. 27.</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:#e9edf3;font-family:'Noto Sans KR',sans-serif;display:flex;flex-direction:column;align-items:center;padding:30px 0;}
+  #card{width:800px;background-color:#fffdf7;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#dfe6f1 31px,#dfe6f1 32px);position:relative;padding:40px 44px 30px 76px;box-shadow:0 6px 24px rgba(0,0,0,.12);}
+  #card::before{content:"";position:absolute;top:0;bottom:0;left:52px;width:2px;background:#d84a4a;opacity:.75;}
+  .top{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:26px;}
+  .top .l{display:flex;align-items:center;gap:12px;}
+  .picks{font-family:'Noto Serif KR',serif;font-weight:900;font-size:38px;color:#0d2a5e;letter-spacing:1px;}
+  .badge{background:#d84a4a;color:#fff;font-weight:700;font-size:15px;padding:6px 12px;border-radius:20px;transform:rotate(-4deg);}
+  .date{font-size:20px;font-weight:700;color:#2b6fd8;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .nc{background:#fff;border-top:3px solid #2b6fd8;border-radius:8px;padding:18px 18px 20px;box-shadow:0 2px 8px rgba(13,42,94,.08);}
+  .cat{display:inline-block;font-size:12px;font-weight:700;color:#2b6fd8;background:#eaf1fd;padding:3px 9px;border-radius:4px;margin-bottom:10px;}
+  .headline{font-family:'Noto Serif KR',serif;font-weight:700;font-size:20px;line-height:1.45;color:#0d2a5e;margin-bottom:10px;}
+  .desc{font-size:14px;line-height:1.75;color:#333;}
+  .hl{background:linear-gradient(transparent 55%,#ffe680 55%);font-weight:700;}
+  .foot{margin-top:24px;text-align:center;font-size:14px;font-weight:700;color:#0d2a5e;}
+  .save{margin-top:18px;border:0;background:#0d2a5e;color:#fff;font-weight:700;padding:10px 18px;border-radius:6px;cursor:pointer;font-family:inherit;}
+</style>
+</head>
+<body>
+<div id="card">
+  <div class="top">
+    <div class="l"><span class="picks">TODAY'S PICKS</span><span class="badge">핵심만 쏙!</span></div>
+    <div class="date">2026. 11. 27.</div>
+  </div>
+  <div class="grid">
+    <div class="nc">
+      <span class="cat">정책·입법 · 노동위원회</span>
+      <div class="headline">노동위원회 '우선심문사건' 도입 추진</div>
+      <div class="desc">쟁점이 명확한 부당해고 등 구제신청 사건을 사전검토회의에서 분류하여 <span class="hl">분류일부터 30일 이내</span>에 심문 일정을 배정. 노동위원회규칙 개정안 행정예고 단계.</div>
+    </div>
+    <div class="nc">
+      <span class="cat">판례 · 헌법재판소</span>
+      <div class="headline">옛 노동법 '제3자 개입금지' 조항 위헌</div>
+      <div class="desc">헌법재판소가 재판관 <span class="hl">6대 3 의견으로 위헌</span> 결정. 근로3권에는 제3자의 조언과 지원을 받을 권리가 포함된다고 보아 종전 합헌 결정을 변경.</div>
+    </div>
+    <div class="nc">
+      <span class="cat">정책·입법 · 지방노동감독</span>
+      <div class="headline">노동감독권 지방 첫 위임, 12월 8일 시작</div>
+      <div class="desc">서울·전남광주·경기·경남·제주 5개 지방정부가 <span class="hl">30인 미만 사업장 332곳</span>을 시범 감독. 경남은 조선·제조 등 지역 취약 업종 집중 점검.</div>
+    </div>
+    <div class="nc">
+      <span class="cat">간추린 소식</span>
+      <div class="headline">경남 생활임금 · 수습 연장 무효 · 중처법 유죄</div>
+      <div class="desc">경남도 2027년 생활임금 <span class="hl">시급 1만2,626원</span>. 취업규칙에 없는 수습기간 연장은 동의가 있어도 무효. CSO를 둔 건설업체 전 대표, 항소심에서 유죄.</div>
+    </div>
+  </div>
+  <div class="foot">청아노무법인 · 부산 · 거제 · 통영 | 051-853-4421, 055-637-4421</div>
+</div>
+<button class="save" onclick="saveImg()">이미지 저장하기</button>
+<script>
+function saveImg(){
+  html2canvas(document.getElementById('card'),{scale:2,useCORS:true,backgroundColor:'#fffdf7'}).then(function(c){
+    var a=document.createElement('a');a.download='card_20261127.png';a.href=c.toDataURL('image/png');a.click();
+  });
+}
+</script>
+</body>
+</html>
