@@ -1,6 +1,8 @@
 date: 2026-11-29
 title: [시험] 2026년 11월 27일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
-post_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/post.html
-thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/thumbnail.png
-card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/card.png
+category: 매일 노동뉴스 요약
+parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/parts.html
+kakao_post_date: 2026.11.27(금)
+thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/thumbnail_blog.png
+card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog-test/card_blog.png
 tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #부당해고구제신청 #노동감독 #수습기간 #중대재해처벌법
