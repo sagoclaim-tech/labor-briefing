@@ -1,0 +1,35 @@
+# 카카오 채널 발송 인계 파일 규칙 (데일리 브리핑 발행 직후 작업)
+
+2026. 11. 29. 노무사님 지시로 정리. 카카오 채널 「청아노무법인 노동뉴스 데일리 브리핑」에 매일 보내는 메시지를 PC의 ASIDE 브라우저가 준비할 수 있도록, 그날 넣을 값을 파일로 올려 둔다. 발송 버튼은 노무사님이 직접 누른다. Claude는 카카오 채널로 발송하지 않는다.
+
+## 1. 실제 메시지 형태 (2026. 11. 27. 발송본 기준)
+- 유형: 기본 텍스트형. 전주 같은 요일 메시지를 불러와(복사해) 고쳐 쓴다. 이미지는 불러온 메시지의 것을 그대로 둔다.
+- 본문: 날짜 한 줄. 형식 `YYYY년 M월 D일(요일)` 예: `2026년 11월 27일(금)`
+- 버튼 1: 이름 `노동뉴스 브리핑`, 주소는 그날 브리핑 주소에 카톡 집계용 꼬리표를 붙인 것
+  `https://sagoclaim-tech.github.io/labor-briefing/daily/YYYY-MM-DD.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=YYYY-MM-DD`
+- 버튼 2: 그날 뉴스와 관련 있는 청아노무법인 홈페이지 「판례·해석」 게시글로 연결. 이름은 그 글의 주제를 줄인 말(예: `임신기 근로시간`)
+- 공유하기 버튼 노출, 발송 대상 전체 친구, 푸시 알림 보내지 않음(불러온 메시지 설정 그대로)
+
+## 2. 버튼 2 고르는 법
+- 대상: 홈페이지 `https://xn--o80bq8pj4a8ztxwcn2k.com` 의 판례·해석 게시판(bo_table=precedent, 분류: 노동판례 / 중노위 판정례 / 법제처 해석 / 행정해석 / 민원답변).
+- 검색: `https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&sfl=wr_subject&sop=and&stx=<검색어>` (제목 검색), 같은 주소에 `sfl=wr_content` 를 쓰면 본문 검색. 그날 Top 3와 주요 뉴스의 쟁점어(예: 수습기간, 통상임금, 직장 내 괴롭힘, 중대재해, 부당해고, 연차휴가)로 찾는다.
+- 기준: 그날 Top 3 중 하나와 쟁점이 같은 글을 1순위로 한다. 없으면 주요 뉴스와 쟁점이 같은 글, 그것도 없으면 최근 2주 안에 올라온 글 중 실무 관심이 큰 것을 고르고, 관련 글을 찾지 못했다는 사실을 보고한다.
+- 고른 글은 반드시 열어 제목과 내용이 실제로 그 쟁점을 다루는지 확인한다. 주소는 `https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=N` 형식으로 쓴다.
+- 최근 5회 발송에 쓴 글과 겹치지 않게 한다(`handoff/kakao-log.txt` 참조).
+- 버튼 이름: 글의 주제를 띄어쓰기 포함 14자 이내 명사형으로 줄인다. 긴 줄표, 화살표, 이모지를 쓰지 않는다.
+- 후보를 1순위와 대안 2개까지 골라 보고한다.
+
+## 3. 인계 파일
+- 위치: main 브랜치 `handoff/kakao-today.txt` (공개 주소 `https://sagoclaim-tech.github.io/labor-briefing/handoff/kakao-today.txt`). 매일 덮어쓴다.
+- 형식(줄마다 `이름: 값`, 순서 고정):
+```
+date: 2026-11-27
+text: 2026년 11월 27일(금)
+button1_name: 노동뉴스 브리핑
+button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
+button2_name: 임신기 근로시간
+button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=000
+```
+- 같은 커밋에서 `handoff/kakao-log.txt` 맨 아래에 `YYYY-MM-DD | button2_name | button2_url` 한 줄을 덧붙인다(최근 30줄만 유지).
+- 브리핑 공개 주소가 열리는 것을 확인한 뒤에 올린다. 노무사님이 버튼 2를 대안으로 바꾸라고 하면 파일을 고쳐 다시 올린다.
+- 올린 뒤 공개 주소에서 date 줄이 오늘 날짜로 보이는지 확인한다(반영에 몇 분 걸릴 수 있음).

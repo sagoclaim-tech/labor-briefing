@@ -1,0 +1,6 @@
+date: 2026-11-29
+text: 2026년 11월 29일(일) 시험
+button1_name: 노동뉴스 브리핑
+button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-11-27.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-11-27
+button2_name: 판례·해석 모음
+button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent
