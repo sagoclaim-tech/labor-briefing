@@ -1,0 +1,148 @@
+
+/* 상담 신청 */
+#ca-consult,.cc-wrap{max-width:900px;margin:0 auto 100px;color:#333;word-break:keep-all;text-align:left}
+.cc-wrap{padding:0 20px}
+.cc-writing #bo_w > h2,.cc-writing #container_title{display:none}
+.cc-steps{display:flex;justify-content:space-between;list-style:none;margin:0 0 44px;padding:0;counter-reset:s}
+.cc-steps li{flex:1;text-align:center;position:relative;color:#9aa3ad;font-size:15px}
+.cc-steps li:before{content:"";position:absolute;top:17px;left:-50%;width:100%;height:2px;background:#dfe4ea;z-index:0}
+.cc-steps li:first-child:before{display:none}
+.cc-steps li span{position:relative;z-index:1;display:inline-flex;width:36px;height:36px;border-radius:50%;background:#dfe4ea;color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
+.cc-steps li em{display:block;font-style:normal}
+.cc-steps li.on span,.cc-steps li.done span{background:#1f6fae}
+.cc-steps li.on,.cc-steps li.done{color:#1f6fae;font-weight:700}
+.cc-steps li.done:before,.cc-steps li.on:before{background:#1f6fae}
+.cc-q{font-size:24px;font-weight:700;color:#222;margin:34px 0 10px;letter-spacing:-.8px}
+.cc-q small{font-size:15px;color:#888;font-weight:400}
+.cc-hint{color:#777;font-size:15px;margin:0 0 18px}
+.cc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cc-grid3{grid-template-columns:repeat(3,1fr)}
+.cc-card{display:flex;flex-direction:column;gap:6px;text-align:left;background:#fff;border:2px solid #e2e7ee;border-radius:14px;padding:18px 16px;cursor:pointer;transition:.15s;font-family:inherit}
+.cc-card strong{font-size:17px;color:#222;letter-spacing:-.5px}
+.cc-card span{font-size:13px;color:#888;line-height:1.5}
+.cc-card:hover{border-color:#8fb7d8}
+.cc-card.sel{border-color:#1f6fae;background:#f0f6fc}
+.cc-card.sel strong{color:#1f6fae}
+.cc-form{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.cc-row{display:flex;flex-direction:column;gap:6px;font-size:15px;color:#444}
+.cc-row span i{color:#d33;font-style:normal}
+.cc-full{grid-column:1/-1}
+.cc-row input,.cc-row select,.cc-row textarea{width:100%;box-sizing:border-box;border:1px solid #cfd6de;border-radius:8px;padding:11px 12px;font-size:16px;font-family:inherit;background:#fff;color:#222}
+.cc-row textarea{resize:vertical;height:auto!important;padding:11px 12px!important}
+.cc-row input,.cc-row select{height:48px!important;line-height:normal!important;padding:0 12px!important;margin:0!important}
+.cc-cap input{height:34px}
+.cc-note{margin:18px 0 0;padding:14px 16px;background:#fff8ec;border-radius:8px;color:#8a5a00;font-size:14px;line-height:1.6}
+.cc-staff{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:24px 0 0;padding:16px 20px;background:#f0f6fc;border-radius:12px}
+.cc-staff span{font-size:14px;color:#1f6fae;font-weight:700}
+.cc-staff strong{font-size:20px;color:#222}
+.cc-staff em{font-style:normal;font-size:14px;color:#666}
+.cc-summary{border:1px solid #e2e7ee;border-radius:14px;padding:4px 20px 18px;margin-bottom:10px}
+.cc-summary .cc-staff{margin:16px 0 12px}
+.cc-summary p{margin:0 0 8px;font-size:16px}
+.cc-summary p a{margin-left:8px;font-size:14px;color:#1f6fae;text-decoration:underline}
+.cc-summary ul{list-style:none;margin:0;padding:0;font-size:14px;color:#555;line-height:1.8}
+.cc-summary ul b{color:#333;margin-right:4px}
+.cc-files{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cc-file{display:flex;align-items:center;gap:10px;border:1px dashed #b9c4d0;border-radius:8px;padding:10px 12px;font-size:14px;color:#555}
+.cc-file span{flex:0 0 auto;font-weight:700;color:#1f6fae}
+.cc-file input{min-width:0;flex:1;font-size:13px}
+.cc-agree{margin-top:30px;display:flex;flex-direction:column;gap:8px}
+.cc-agree label{font-size:15px;cursor:pointer}
+.cc-agree label b{color:#1f6fae}
+.cc-terms{background:#f6f7f9;border-radius:8px;padding:12px 14px;font-size:13px;color:#666;line-height:1.7;margin-bottom:8px}
+.cc-cap{margin-top:6px}
+.cc-err{color:#d33;font-size:15px;min-height:1.2em;margin:16px 0 0}
+.cc-nav{display:flex;justify-content:space-between;align-items:center;margin-top:30px;gap:12px}
+.cc-prev,.cc-next,.cc-call,.cc-home{border:0;border-radius:30px;padding:15px 34px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block;text-align:center}
+.cc-prev,.cc-home{background:#eef1f5;color:#555}
+.cc-next,.cc-call{background:#1f6fae;color:#fff}
+.cc-next[disabled]{background:#b9c7d4;cursor:default}
+.cc-done{text-align:center;padding:10px 0 40px}
+.cc-done p{color:#555;font-size:16px;margin:0 0 20px}
+.cc-done a{margin:6px}
+.cc-intro{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 50px;list-style:none;padding:0}
+.cc-intro li{background:#f6f8fb;border-radius:12px;padding:18px 14px;text-align:center;font-size:14px;color:#666;line-height:1.5}
+.cc-intro li b{display:block;font-size:13px;color:#1f6fae;margin-bottom:4px}
+.cc-intro li strong{display:block;font-size:17px;color:#222;margin-bottom:4px}
+@media (max-width:768px){
+ #ca-consult{margin-bottom:60px}
+ .cc-steps{margin-bottom:30px}
+ .cc-steps li{font-size:11.5px}
+ .cc-steps li span{width:28px;height:28px;font-size:13px}
+ .cc-steps li:before{top:13px}
+ .cc-q{font-size:19px;margin-top:26px}
+ .cc-hint{font-size:14px}
+ .cc-grid,.cc-grid3{grid-template-columns:1fr 1fr;gap:10px}
+ .cc-grid3{grid-template-columns:1fr}
+ .cc-card{padding:14px 12px}
+ .cc-card strong{font-size:15px}
+ .cc-card span{font-size:12px}
+ .cc-form,.cc-files{grid-template-columns:1fr}
+ .cc-intro{grid-template-columns:1fr 1fr}
+ .cc-prev,.cc-next{padding:13px 22px;font-size:16px}
+ .cc-staff strong{font-size:18px}
+}
+/* 상담 신청: 글씨 확대 및 진한 색 */
+.cc-card strong span{font-size:inherit!important;color:inherit!important;line-height:inherit}
+.ca-s05 .ca-head p{color:#222}
+.cc-agree input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
+#ca-consult,.cc-wrap{color:#222}
+.cc-intro li{font-size:16px;color:#333;padding:22px 16px}
+.cc-intro li b{font-size:15px}
+.cc-intro li strong{font-size:20px;color:#111}
+.cc-steps li{font-size:17px;color:#444}
+.cc-steps li span{width:42px;height:42px;font-size:17px;background:#c9d1da}
+.cc-steps li:before{top:20px;background:#c9d1da}
+.cc-q{font-size:28px;color:#111}
+.cc-q small{font-size:17px;color:#444}
+.cc-hint{font-size:17px;color:#333}
+.cc-card{padding:22px 18px}
+.cc-card strong{font-size:20px;color:#111}
+.cc-card span{font-size:15px;color:#333}
+.cc-row{font-size:17px;color:#222}
+.cc-row input,.cc-row select{height:54px!important;font-size:17px!important;color:#111}
+.cc-row textarea{font-size:17px!important;color:#111}
+.cc-note{font-size:16px;color:#6b4500}
+.cc-staff{padding:18px 22px}
+.cc-staff span{font-size:16px}
+.cc-staff strong{font-size:22px;color:#111}
+.cc-staff em{font-size:16px;color:#333}
+.cc-staff-list{display:flex;flex-wrap:wrap;gap:6px 30px}
+.cc-staff-list p{margin:0;display:flex;align-items:baseline;gap:8px}
+.cc-summary p{font-size:18px;color:#111}
+.cc-summary ul{font-size:16px;color:#222}
+.cc-summary ul b{color:#111}
+.cc-file{font-size:16px;color:#222}
+.cc-file input{font-size:15px}
+.cc-agree label{font-size:17px;color:#111}
+.cc-terms{font-size:15px;color:#333}
+.cc-err{font-size:17px}
+.cc-prev,.cc-next,.cc-call,.cc-home{font-size:18px;padding:16px 36px}
+.cc-prev,.cc-home{color:#222}
+.cc-done p{font-size:18px;color:#222}
+.cc-cap #captcha{font-size:16px}
+.cc-cap #captcha #captcha_img{height:52px;width:auto}
+.cc-cap #captcha #captcha_key{height:52px;width:120px;font-size:22px;color:#111}
+.cc-cap #captcha button{height:52px;width:52px}
+.cc-cap #captcha #captcha_info{display:block;font-size:16px;color:#333;margin-top:8px}
+@media (max-width:768px){
+ .cc-intro li{font-size:15px;padding:18px 12px}
+ .cc-intro li strong{font-size:18px}
+ .cc-steps li{font-size:13px}
+ .cc-steps li span{width:32px;height:32px;font-size:14px}
+ .cc-steps li:before{top:15px}
+ .cc-q{font-size:22px}
+ .cc-hint{font-size:16px}
+ .cc-card{padding:16px 14px}
+ .cc-card strong{font-size:17px}
+ .cc-card span{font-size:14px}
+ .cc-row{font-size:16px}
+ .cc-staff strong{font-size:19px}
+ .cc-staff em{font-size:15px}
+ .cc-staff-list{flex-direction:column}
+ .cc-summary p{font-size:17px}
+ .cc-agree label{font-size:16px}
+ .cc-terms{font-size:14px}
+ .cc-prev,.cc-next{padding:14px 24px;font-size:17px}
+}
+
