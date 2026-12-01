@@ -1,9 +1,9 @@
-date: 2026-12-01
-text: 2026년 12월 1일(화)
+date: 2026-12-02
+text: 2026년 12월 2일(수)
 button1_name: 노동뉴스 브리핑
-button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-01.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-01
-button2_name: 과로 산재 인정
-button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=370
+button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-02.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-02
+button2_name: 요양 중 해고
+button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=55
 post_title: [청아노무법인] 노동뉴스 데일리 브리핑
-post_text: 2026.12.01(화)
-post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-01.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-01
+post_text: 2026.12.02(수)
+post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-02.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-02
