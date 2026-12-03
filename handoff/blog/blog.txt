@@ -1,8 +1,8 @@
-date: 2026-12-03
-title: 2026년 12월 3일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
+date: 2026-12-04
+title: 2026년 12월 4일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
 category: 매일 노동뉴스 요약
-parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261203
-kakao_post_date: 2026.12.03(목)
-thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261203
-card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261203
-tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #정년연장 #시용기간해고 #해고서면통지 #지방노동감독관
+parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261204
+kakao_post_date: 2026.12.04(금)
+thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261204
+card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261204
+tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #고용노동부예산 #휴게시간 #업무상질병 #산재예방
