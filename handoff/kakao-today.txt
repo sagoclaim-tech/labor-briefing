@@ -2,8 +2,8 @@ date: 2026-12-07
 text: 2026년 12월 7일(월)
 button1_name: 노동뉴스 브리핑
 button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-07.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-07
-button2_name: 근로자성 실질
-button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=500
+button2_name: 휴게시간 선택권
+button2_url: https://nomu.kr/J19601838/news?action=view&id=2BA7947927BB404A9C951AFE8BE11F2A&view=8D6030EB0FE14F82BA0FDF5A73E7D2E8
 post_title: [청아노무법인] 노동뉴스 데일리 브리핑
 post_text: 2026.12.07(월)
 post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-07.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-07
