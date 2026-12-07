@@ -1,8 +1,8 @@
-date: 2026-12-07
-title: 2026년 12월 7일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
+date: 2026-12-08
+title: 2026년 12월 8일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
 category: 매일 노동뉴스 요약
-parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261207
-kakao_post_date: 2026.12.07(월)
-thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261207
-card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261207
-tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #지방노동감독 #근로자성 #산재소송비용 #산재사망사고
+parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261208
+kakao_post_date: 2026.12.08(화)
+thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261208
+card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261208
+tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #징계위원회변호사동석 #근로복지공단 #부당전보구제신청 #건강손상자녀산재
