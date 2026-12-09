@@ -1,9 +1,9 @@
-date: 2026-12-09
-text: 2026년 12월 9일(수)
+date: 2026-12-10
+text: 2026년 12월 10일(목)
 button1_name: 노동뉴스 브리핑
-button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-09.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-09
-button2_name: 중처법 적용단위
-button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=499
+button1_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-10.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-10
+button2_name: 미용사 근로자성
+button2_url: https://xn--o80bq8pj4a8ztxwcn2k.com/bbs/board.php?bo_table=precedent&wr_id=1284
 post_title: [청아노무법인] 노동뉴스 데일리 브리핑
-post_text: 2026.12.09(수)
-post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-09.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-09
+post_text: 2026.12.10(목)
+post_url: https://sagoclaim-tech.github.io/labor-briefing/daily/2026-12-10.html?utm_source=kakao&utm_medium=briefing&utm_campaign=daily_briefing&utm_content=2026-12-10
