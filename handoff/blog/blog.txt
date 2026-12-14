@@ -1,8 +1,8 @@
-date: 2026-12-14
-title: 2026년 12월 14일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
+date: 2026-12-15
+title: 2026년 12월 15일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
 category: 매일 노동뉴스 요약
-parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261214
-kakao_post_date: 2026.12.14(월)
-thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261214
-card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261214
-tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #직장내괴롭힘 #장해급여 #평균임금 #성희롱징계
+parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261215
+kakao_post_date: 2026.12.15(화)
+thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261215
+card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261215
+tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #동일가치노동 #임금피크제 #직장내괴롭힘 #중대재해
