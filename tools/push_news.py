@@ -13,6 +13,7 @@
 사용
   python3 tools/push_news.py <이전 커밋> <현재 커밋>     변경분에서 새 브리핑을 찾아 발송
   python3 tools/push_news.py --date 2026-11-17 [--dry]   해당 날짜 브리핑을 바로 발송(시험·재발송용)
+  python3 tools/push_news.py --date 2026-11-17 --last 1  가장 최근에 알림을 켠 기기 1대에만 시험 발송
 """
 import base64
 import json
@@ -118,12 +119,14 @@ def api(cfg, body):
     return r.json()
 
 
-def send(cfg, msgs):
+def send(cfg, msgs, last=0):
     from pywebpush import webpush, WebPushException
     res = api(cfg, {"action": "list", "key": cfg["key"]})
     if not res.get("ok"):
         raise RuntimeError("구독 목록을 받지 못했습니다: " + str(res.get("error")))
     subs, ok, bad, gone = res.get("subs", []), 0, 0, []
+    if last > 0:  # 시험용: 가장 최근에 등록된 기기 N대에만 보낸다(앱에서 알림을 껐다 켠 기기가 맨 뒤에 붙는다)
+        subs = subs[-last:]
     for s in subs:
         info = {"endpoint": s["endpoint"], "keys": {"p256dh": s["p256dh"], "auth": s["auth"]}}
         for m in msgs:
@@ -152,6 +155,11 @@ def main():
     a = sys.argv[1:]
     dry = "--dry" in a
     a = [x for x in a if x != "--dry"]
+    last = 0
+    if "--last" in a:
+        i = a.index("--last")
+        last = int(a[i + 1]) if i + 1 < len(a) and a[i + 1].isdigit() else 1
+        a = a[:i] + a[i + 2:]
     today = datetime.now(KST).date()
     if a[:1] == ["--date"] and len(a) > 1 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", a[1]):
         days = [a[1]]
@@ -183,7 +191,7 @@ def main():
         return
     for d in days:
         print(f"{d}: 공개 주소 반영 {'확인' if wait_live(d) else '미확인(그대로 발송)'}")
-    n, ok, bad, gone = send(cfg, msgs)
+    n, ok, bad, gone = send(cfg, msgs, last)
     print(f"발송: 구독 {n}대, 성공 {ok}건, 실패 {bad}건, 만료 {gone}대")
     if bad and not ok:
         sys.exit(1)

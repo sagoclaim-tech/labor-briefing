@@ -2,6 +2,7 @@
 # - daily/*.html이 main에 올라올 때 실행. 이번 변경으로 본문이 처음 채워진 브리핑만 알린다(tools/push_news.py).
 # - Secret PUSH_CONFIG가 필요하다(cheonga-labor 저장소와 같은 값). 없으면 보내지 않는다.
 # - 수동 실행: date에 날짜(예: 2026-11-17)를 넣으면 그 날짜 브리핑 알림을 다시 보낸다.
+#   last에 숫자를 넣으면 가장 최근에 알림을 켠 기기 그 대수에만 보낸다(본인 기기 시험용: 앱에서 알림을 껐다 켠 직후 last=1).
 name: 노동뉴스 새 소식 알림
 
 on:
@@ -13,6 +14,10 @@ on:
       date:
         description: "다시 알릴 브리핑 날짜(예: 2026-11-17)"
         required: true
+      last:
+        description: "시험용: 가장 최근에 알림을 켠 기기 N대에만 발송(비우면 전체)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -37,6 +42,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
           DATE: ${{ github.event.inputs.date }}
+          LAST: ${{ github.event.inputs.last }}
         run: |
           pip install --quiet pywebpush requests
-          if [ -n "$DATE" ]; then python3 tools/push_news.py --date "$DATE"; else python3 tools/push_news.py "$BEFORE" "$AFTER"; fi
+          if [ -n "$DATE" ] && [ -n "$LAST" ]; then python3 tools/push_news.py --date "$DATE" --last "$LAST"; elif [ -n "$DATE" ]; then python3 tools/push_news.py --date "$DATE"; else python3 tools/push_news.py "$BEFORE" "$AFTER"; fi
