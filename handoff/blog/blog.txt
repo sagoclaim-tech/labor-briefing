@@ -1,8 +1,8 @@
-date: 2026-12-16
-title: 2026년 12월 16일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
+date: 2026-12-17
+title: 2026년 12월 17일 노동뉴스 브리핑 | 부산·거제·통영 청아노무법인
 category: 매일 노동뉴스 요약
-parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261216
-kakao_post_date: 2026.12.16(수)
-thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261216
-card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261216
-tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #위험직무순직 #정년연장 #근로자추정제 #직장내괴롭힘
+parts_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/parts.html?v=20261217
+kakao_post_date: 2026.12.17(목)
+thumbnail_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/thumbnail_blog.png?v=20261217
+card_url: https://sagoclaim-tech.github.io/labor-briefing/handoff/blog/card_blog.png?v=20261217
+tags: #거제노무사 #통영노무사 #부산노무사 #청아노무법인 #거제노무법인 #급여아웃소싱 #노무자문 #취업규칙정비 #직장내괴롭힘대리 #성희롱조사 #손해사정 #근로자성 #부당해고 #정년연장 #산재신청
